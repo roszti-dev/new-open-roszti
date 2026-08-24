@@ -69,15 +69,17 @@ export default async function Page({
       </div>
       <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
         <div className="flex flex-col items-center justify-center rounded-xl border bg-secondary/60 p-3 text-center">
-          <p className="font-medium">Státusz</p>
+          <p className="font-medium text-muted-foreground">Státusz</p>
           <p className="font-semibold text-3xl">{status}</p>
         </div>
         <div className="flex flex-col items-center justify-center rounded-xl border bg-secondary/60 p-3 text-center">
-          <p className="font-medium">Elért pontszám</p>
+          <p className="font-medium text-muted-foreground">Elért pontszám</p>
           <p className="font-semibold text-3xl">{score || "-"}</p>
         </div>
         <div className="flex flex-col items-center justify-center rounded-xl border bg-secondary/60 p-3 text-center">
-          <p className="font-medium">Szavazati jog / Aktivitás</p>
+          <p className="font-medium text-muted-foreground">
+            Szavazati jog / Aktivitás
+          </p>
           <p className="font-semibold text-3xl">{activity}</p>
         </div>
       </div>
@@ -102,9 +104,9 @@ export default async function Page({
             .map((item) => (
               <div
                 key={item.event}
-                className="flex items-center justify-between rounded-xl border border-primary/50 bg-primary/20 p-3"
+                className="flex items-center justify-between rounded-xl border border-primary/30 bg-primary/15 p-3"
               >
-                <p className="font-semibold">{item.event}</p>
+                <p className="font-semibold opacity-80">{item.event}</p>
                 <p className="font-extra font-extrabold text-xl">
                   {item.value.toString()}
                 </p>
@@ -113,7 +115,7 @@ export default async function Page({
         </div>
       ) : (
         <div className="flex grow flex-col items-center justify-center">
-          <div className="flex size-18 items-center justify-center rounded-md bg-primary text-primary-foreground">
+          <div className="flex size-18 items-center justify-center rounded-xl bg-primary text-primary-foreground">
             <CircleOff className="size-10" />
           </div>
           <p className="mt-5 font-semibold text-2xl">No Activity</p>
