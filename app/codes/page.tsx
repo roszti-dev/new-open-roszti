@@ -12,9 +12,9 @@ export default async function GenerateCodesPage({
   if (!quantity) {
     return (
       <div className="flex grow items-center justify-center p-6">
-        <form className="flex w-full max-w-md flex-col gap-4">
-          <p className="font-semibold text-2xl">Generate Codes</p>
-          <div className="space-y-2">
+        <form className="flex w-full max-w-sm flex-col gap-4">
+          <p className="font-bold font-extra text-3xl">Generate Codes</p>
+          <div className="space-y-3">
             <Input
               type="number"
               name="quantity"
@@ -22,12 +22,13 @@ export default async function GenerateCodesPage({
               required
               min={1}
               max={1000}
+              className="rounded-xl"
             />
             <p className="text-muted-foreground text-sm">
               Enter the number of codes you want to generate (max 1000).
             </p>
           </div>
-          <Button>Submit</Button>
+          <Button className="rounded-xl">Submit</Button>
         </form>
       </div>
     );
