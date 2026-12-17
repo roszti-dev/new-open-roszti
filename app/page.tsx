@@ -39,7 +39,7 @@ export default async function Page({
 
   const name = await getNameByCode(code || "LDRL85");
 
-  const range = "2025-2026 tavasz";
+  const range = process.env.ROSZTI_SEMESTER_NAME || "2025-2026 tavasz";
 
   const data = await getData(range, name);
 
